@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #ffffff;
+  --color-surface: #f8fafc;
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-brand: rgba(249, 115, 22, 1);
+  --color-brand-weak: rgb(244, 219, 200);
+  /* additional accents */
+  --color-success: rgb(58, 152, 85);
+  --color-danger: rgb(222, 51, 51);
+  --color-product: rgba(128, 100, 162, 1);
+  --color-event: goldenrod;
+  --border-muted: rgba(206, 212, 218, 1);
+  /* gradients */
+  --gradient-primary-start: #06697c;
+  --gradient-primary-end: #10c2e5;
+  --gradient-secondary-start: gold;
+  --gradient-secondary-end: goldenrod;
+  --gradient-cta-start: orange;
+  --gradient-cta-end: yellow;
+}
+
+.dark {
+  --color-bg: #0B1220;
+  --color-surface: #111827;
+  --color-text: #e5e7eb;
+  --color-text-muted: #9ca3af;
+  --color-brand: rgba(249, 115, 22, 1);
+  --color-brand-weak: rgb(63, 42, 25);
+  /* keep accents consistent in dark; adjust if desired */
+  --color-success: rgb(58, 152, 85);
+  --color-danger: rgb(222, 51, 51);
+  --color-product: rgba(128, 100, 162, 1);
+  --color-event: goldenrod;
+  --border-muted: rgba(55, 65, 81, 1);
+  --gradient-primary-start: #065167;
+  --gradient-primary-end: #0da7c6;
+  --gradient-secondary-start: goldenrod;
+  --gradient-secondary-end: #b8860b;
+  --gradient-cta-start: #d97706;
+  --gradient-cta-end: #f59e0b;
+}
+
+html, body, #root {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+@font-face {
+  font-family: samarkand;
+  src: url("../src/assets/SamarkanNormal-Gg5D.ttf");
+}
+
+#samarkand {
+  font-family: samarkand;
+}
+
+#loader {
+  margin-top: 32vh;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+}
+
+#fact{
+  width:20vw;
+  color: var(--color-text);
+  text-align:center;
+}
+
+#loadLogo{
+  width:20vw;
+  text-align:center;
+}
+
+#factHead{
+  text-align:center;
+  width:20vw;
+  font-family:"Arial";
+  font-weight: bold;
+}
+
+#logo{
+  margin-left:auto;
+  margin-right:auto;
+  height:70px;
+  width: 70px;
+  border-radius: 50%;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+/* color of the scroll bar */
+::-webkit-scrollbar-thumb {
+    background: var(--color-brand);
+}
+
+/* color on the sides of the scroll bar */
+
+::-webkit-scrollbar-track {
+    background: var(--color-surface);
+}
+
+/* radius of the scroll bar */
+::-webkit-scrollbar-thumb {
+    border-radius: 2px;
+
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.pagination-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    gap: 10px;
+    box-shadow: 0 0 4px var(--color-brand);
+    border: 1px solid var(--color-brand);
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+.page-btn {
+    list-style-type: none;
+}
+.page-btn-link {
+    padding: 10px;
+    display: inline-block;
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.5s;
+    color: var(--color-brand);
+}
+.page-btn-link:not(.active):hover {
+    background-color: var(--color-brand-weak);
+}
+.active {
+    background-color: var(--color-brand);
+    color: white;
+    font-weight: 600;
+    border-radius: 50%;
+}
+.prev, .next {
+    width: max-content;
+    border-radius: 5px;
+}
+.disabled{
+    pointer-events: none;
+    opacity: 0.5;
+}
+.break {
+    color: var(--color-brand);
+    pointer-events: none;
+    border: none;
+    font-weight: 600;
+}
